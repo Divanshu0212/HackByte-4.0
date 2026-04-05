@@ -17,6 +17,13 @@ dist-ssr
 # Local data storage
 .data
 
+# Large media files (uncompressed videos only, allow .zip)
+public/Elixa.mp4
+public/*.mp4
+public/*.mov
+public/*.avi
+# Note: .zip files are allowed for demo distribution
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

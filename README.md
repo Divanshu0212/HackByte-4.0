@@ -187,9 +187,12 @@ Mark task complete → Instant updates across all dashboards. Unlock dependent t
 
 **Full Demo Video**
 
-https://github.com/user-attachments/assets/elixa.mp4
+<a href="./public/Elixa-Demo.zip" download>
+  <img src="https://img.shields.io/badge/📥_Download_Demo_Video-543_MB-blue?style=for-the-badge" alt="Download Demo Video" />
+</a>
 
-*Complete walkthrough: From event description to live execution*
+*Complete walkthrough: From event description to live execution*  
+*Click above to download the full demo video (Elixa.mp4 in ZIP format)*
 
 </div>
 
@@ -991,9 +994,18 @@ All operator dashboards stay in sync automatically. No race conditions or stale 
 
 **Watch how relay abstraction enables seamless real-time coordination:**
 
-https://github.com/user-attachments/assets/elixa.mp4
+<div align="center">
 
-*Demo: Event orchestration with real-time sync across operator dashboards*
+<a href="./public/Elixa-Demo.zip" download>
+  <img src="https://img.shields.io/badge/📥_Download_Full_Demo-SpacetimeDB_in_Action-FF6B6B?style=for-the-badge" alt="Download Demo" />
+</a>
+
+<br/><br/>
+
+*Demo showcases: SpacetimeDB real-time sync, 3-layer architecture, and live event orchestration*  
+*Download the ZIP file to watch the complete video demonstration*
+
+</div>
 
 </div>
 
