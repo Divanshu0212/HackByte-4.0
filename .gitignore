@@ -17,12 +17,14 @@ dist-ssr
 # Local data storage
 .data
 
-# Large media files (uncompressed videos only, allow .zip)
+# Large media files (videos and archives)
 public/Elixa.mp4
+public/Elixa-Demo.zip
 public/*.mp4
 public/*.mov
 public/*.avi
-# Note: .zip files are allowed for demo distribution
+public/*.zip
+# NOTE: Demo videos should be hosted externally (YouTube, Google Drive, etc.)
 
 # Editor directories and files
 .vscode/*
