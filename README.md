@@ -26,7 +26,33 @@
 
 ---
 
-## 📑 Table of Contents
+## � Featured Demo
+
+<div align="center">
+
+### Your Event Dashboard - After Login
+
+<img src="./public/afterloginpage.png" alt="Dashboard" width="90%" />
+<p><em>Personalized event command deck with real-time task tracking</em></p>
+
+<br/>
+
+### 🎬 Watch ELIXA in Action
+
+**Full Demo Video**
+
+<a href="https://youtu.be/CcdWeXapRUU" target="_blank">
+  <img src="https://img.shields.io/badge/📺_Watch_on_YouTube-ELIXA_Demo-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo on YouTube" />
+</a>
+
+*Complete walkthrough: From event description to live execution*  
+*Click above to watch the full demo video on YouTube*
+
+</div>
+
+---
+
+## �📑 Table of Contents
 
 <div align="center">
 
@@ -179,22 +205,102 @@ Mark task complete → Instant updates across all dashboards. Unlock dependent t
 
 ---
 
-## 📺 Demo
+### 📸 Features in Action — Complete UI Showcase
 
-<div align="center">
+<details open>
+<summary><h3>⚙️ Event Setup & Planning</h3></summary>
 
-### 🎬 Watch ELIXA in Action
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Describe Your Event</h4>
+      <img src="./public/EventSetup_describeUrEVent.png" alt="Event Setup" width="100%" />
+      <p><em>Natural language event description interface</em><br/><sub>Define your event, participants, timeline, and requirements in plain English</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Permission & Approvals Status</h4>
+      <img src="./public/PermissionsApprovalsStatusCheckofEventsandTeams.png" alt="Permissions Status" width="100%" />
+      <p><em>Real-time tracking of all permissions and approvals</em><br/><sub>Monitor institute NOCs, venue approvals, and compliance gates</sub></p>
+    </td>
+  </tr>
+</table>
 
-**Full Demo Video**
+</details>
 
-<a href="https://youtu.be/CcdWeXapRUU" target="_blank">
-  <img src="https://img.shields.io/badge/📺_Watch_on_YouTube-ELIXA_Demo-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo on YouTube" />
-</a>
+<details open>
+<summary><h3>👥 Team Management & Access Control</h3></summary>
 
-*Complete walkthrough: From event description to live execution*  
-*Click above to watch the full demo video on YouTube*
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Role Management & Access Tokens</h4>
+      <img src="./public/ManageRolesWithAccessTokens_OperatorAccesscoCodesDisplay.png" alt="Access Tokens" width="100%" />
+      <p><em>Generate unique access codes for team members</em><br/><sub>Director creates role-based codes for Venue Lead, Sponsor Lead, Tech Lead, Volunteers, etc.</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Phase Command Board</h4>
+      <img src="./public/PhaseCOmmandBoard_checkpointPulse.png" alt="Phase Checkpoints" width="100%" />
+      <p><em>Track progress through 6 mandatory phases</em><br/><sub>Visual checkpoint system: Permissions → Venue → Sponsors → Registration → Volunteers → Go/No-Go</sub></p>
+    </td>
+  </tr>
+</table>
 
-</div>
+</details>
+
+<details open>
+<summary><h3>📋 Task Management & Execution</h3></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Task Management Pane</h4>
+      <img src="./public/TaskManagement_Pane.png" alt="Task Management" width="100%" />
+      <p><em>Role-specific task dashboard</em><br/><sub>See only your assigned tasks with dependencies, deadlines, and completion status</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Activity Feed & Voice Announcements</h4>
+      <img src="./public/ActivityFeedANdVoiceAnnouncementsArena.png" alt="Activity Feed" width="100%" />
+      <p><em>Real-time activity updates and voice alerts</em><br/><sub>Watch team progress in real-time, receive notifications, and hear AI voice announcements</sub></p>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details open>
+<summary><h3>🎮 Live Event Execution</h3></summary>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>Game Event Operator Console</h4>
+      <img src="./public/GameEventOperatorConsole.png" alt="Operator Console" width="100%" />
+      <p><em>Live event command center</em><br/><sub>Control quizzes, manage leaderboards, award points, and trigger voice announcements</sub></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>Live Event Orchestration Page</h4>
+      <img src="./public/LiveEventOrchestration Page.png" alt="Live Orchestration" width="100%" />
+      <p><em>Real-time event coordination dashboard</em><br/><sub>Monitor all live activities, manage phases, and coordinate teams in real-time</sub></p>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details open>
+<summary><h3>🚀 Command Deck Launch</h3></summary>
+
+<table>
+  <tr>
+    <td width="100%" align="center" valign="top">
+      <h4>Hackathon Command Deck - Event Launched</h4>
+      <img src="./public/ExampleEvent_HackathonCommandDeck_Event launched.png" alt="Command Deck Launch" width="80%" />
+      <p><em>Full event command deck after launch</em><br/><sub>Example: HackByte 4.0 showing complete event orchestration interface with all systems live and operational</sub></p>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
